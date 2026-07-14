@@ -494,6 +494,7 @@ void groupchat(int clientfd,string str){
     js["name"]=g_currentUser.getName();
     js["groupid"]=groupid;
     js["msg"]=message;
+    
     js["time"]=getCurrentTime();
     string buffer=js.dump();
     int len=send(clientfd,buffer.c_str(),strlen(buffer.c_str())+1,0);
